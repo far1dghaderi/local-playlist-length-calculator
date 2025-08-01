@@ -24,7 +24,7 @@ program
   .option('--no-recursive', 'Disable recursive scanning')
   .action(async (directory: string, options: any) => {
     try {
-      console.log('🔍 Checking FFmpeg availability...');
+      console.log('\n🔍 Checking FFmpeg availability...');
       const ffmpegAvailable = await FFmpegUtils.checkFFmpeg();
 
       if (!ffmpegAvailable) {
@@ -54,7 +54,7 @@ program
       });
 
       console.log(
-        `\n 🔍${chalk.cyanBright('Scanning directory:')} ${chalk.yellowBright(dirPath)}`
+        `\n🔍 ${chalk.cyanBright('Scanning directory:')} ${chalk.yellowBright(dirPath)}`
       );
       console.log(
         `📁 ${chalk.cyanBright('Recursive:')} ${options.recursive ? chalk.greenBright('Yes') : chalk.redBright('No')}`
